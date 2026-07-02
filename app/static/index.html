@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Codes</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Project Codes</h1>
+    <p>Interface de test pour la rotation de clé au transfert.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Créer une licence</h2>
+      <form id="create-license-form">
+        <label>Code d'origine<input type="text" name="original_code" required value="ABC-123" /></label>
+        <label>Propriétaire<input type="text" name="owner" required value="vendeur1" /></label>
+        <button type="submit">Créer</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Transférer une licence</h2>
+      <form id="transfer-license-form">
+        <label>Licence ID<input type="text" name="license_id" required /></label>
+        <label>Code actuel<input type="text" name="current_code" required /></label>
+        <label>Acheteur<input type="text" name="buyer" required value="acheteur1" /></label>
+        <button type="submit">Transférer</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Confirmer la réception</h2>
+      <form id="confirm-reception-form">
+        <label>Licence ID<input type="text" name="license_id" required /></label>
+        <label>Code reçu<input type="text" name="received_code" required /></label>
+        <label>Acheteur<input type="text" name="buyer" required value="acheteur1" /></label>
+        <button type="submit">Confirmer</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Vérifier un code</h2>
+      <form id="verify-code-form">
+        <label>Code<input type="text" name="code" required /></label>
+        <button type="submit">Vérifier</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Résultat</h2>
+      <pre id="response-output">Aucune action exécutée.</pre>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
